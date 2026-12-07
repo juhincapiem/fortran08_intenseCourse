@@ -65,7 +65,7 @@ subroutine temgpu_solite(a)
     r = b - Ap
     p = r
 
-    !call MPIdotAllReduce(r, r, n, rdot, a%MPIcomm)
+    call MPIdotAllReduce(r, r, n, rdot, a%MPIcomm)
     if (rdot < 0.0_rp) rdot = 0.0_rp
 
     ierr = 1   ! assume non-convergence until we break out below
