@@ -444,7 +444,7 @@ contains
         end do
         !$omp end target teams distribute parallel do
 
-        call MPI_Allreduce(local, result, 1, MPI_REAL8, MPI_SUM, a%MPIcomm, mpierr)
+        !call MPI_Allreduce(local, result, 1, MPI_REAL8, MPI_SUM, a%MPIcomm, mpierr)
 
     end subroutine gpu_dot
 
