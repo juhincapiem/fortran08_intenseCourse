@@ -1,0 +1,251 @@
+CrayPat/X:  Version 25.03.0 Revision 5ef9ac5bb sles15.6_x86_64  01/22/25 23:08:53
+
+Number of PEs (MPI ranks):    1
+                           
+Number of Nodes:              1
+                           
+Numbers of PEs per Node:      1
+                           
+Numbers of Threads per PE:    1
+                           
+Number of Cores per Socket:  64
+
+Execution start time:  Tue Oct  6 12:31:07 2026
+
+System name and speed:  nid001003  2.408 GHz (nominal)
+
+AMD   Milan                CPU  Family: 25  Model:  1  Stepping:  1
+
+Core Performance Boost:  1 PE has CPB capability
+
+Current path to data file:
+  /projappl/project_465003392/cimne_femuss-team/Cases/FemussCPU.gid/PFemuss.OMPICRAY+pat+102447-2045707376t   (RTS)
+
+
+Notes for table 1:
+
+  This table shows functions that have significant exclusive time,
+    averaged across ranks.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O profile ...
+
+Table 1:  Profile by Function Group and Function
+
+  Time% |     Time | Calls | Group
+        |          |       |  Function
+       
+ 100.0% | 1.240407 | 536.0 | Total
+|-----------------------------------------------------
+|  99.8% | 1.237795 | 534.0 | USER
+||----------------------------------------------------
+||  85.7% | 1.063528 | 133.0 | #2.S
+||  13.7% | 0.169947 |   1.0 | femuss_
+||   0.2% | 0.002985 |   1.0 | exit
+||   0.1% | 0.000670 | 133.0 | #4.G
+||   0.0% | 0.000362 | 133.0 | #3.T
+||   0.0% | 0.000283 | 133.0 | #1.f
+||   0.0% | 0.000019 |    -- | initialize_
+||   0.0% | 0.000001 |    -- | turnof_
+||====================================================
+|   0.2% | 0.002610 |    -- | ETC: ld-linux-x86-64.so.2
+||----------------------------------------------------
+||   0.2% | 0.002610 |    -- | _dl_start_user
+||====================================================
+|   0.0% | 0.000002 |   2.0 | MPI
+||----------------------------------------------------
+||   0.0% | 0.000001 |   1.0 | MPI_INIT
+||   0.0% | 0.000000 |   1.0 | MPI_FINALIZE
+|=====================================================
+
+Notes for table 2:
+
+  This table shows energy and power usage for the nodes with the
+    maximum, mean, and minimum usage, as well as the sum of usage over
+    all nodes.
+    Energy and power for accelerators is also shown, if available.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O program_energy ...
+
+Table 2:  Program Energy and Power Usage from Cray PM
+
+Total
+
+  
+===============================================
+  Total
+-----------------------------------------------
+  Process Time      1.271332 secs
+===============================================
+
+Notes for table 3:
+
+  This table shows values shown for HiMem calculated from information
+    in the /proc/self/numa_maps files captured near the end of the
+    program. It is the total size of all pages, including huge pages,
+    that were actually mapped into physical memory from both private
+    and shared memory segments.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O himem ...
+
+Table 3:  Memory High Water Mark by Numa Node
+
+Numanode
+
+  
+=============================================================================
+  numanode.0
+-----------------------------------------------------------------------------
+  Process HiMem (MiBytes)          119.9 
+  HiMem Numa Node 0 (MiBytes)      100.2 MiBytes
+  HiMem Numa Node 1 (MiBytes)        4.3 MiBytes
+  HiMem Numa Node 2 (MiBytes)        3.6 MiBytes
+  HiMem Numa Node 4 (MiBytes)        0.0 MiBytes
+  HiMem Numa Node 5 (MiBytes)        1.4 MiBytes
+  HiMem Numa Node 6 (MiBytes)        0.1 MiBytes
+  HiMem Numa Node 7 (MiBytes)       10.2 MiBytes
+=============================================================================
+
+Notes for table 4:
+
+  This table shows total wall clock time for the ranks with the
+    maximum, mean, and minimum time, as well as the average across
+    ranks.
+    It also shows maximum memory usage from /proc/self/numa_maps for
+    those ranks, and on average.  The usage is total size of all
+    pages, including huge pages, that were actually mapped into
+    physical memory from both private and shared memory segments.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O program_time ...
+
+Table 4:  Wall Clock Time, Memory High Water Mark
+
+  Process |   Process | Total
+     Time |     HiMem | 
+          | (MiBytes) | 
+-----------------------------
+ 1.271332 |     119.9 | Total
+=============================
+
+========================  Additional details  ========================
+
+General table notes:
+
+    The default notes for a table are based on the default definition of
+    the table, and do not account for the effects of command-line options
+    that may modify the content of the table.
+    
+    Detailed notes, produced by the pat_report -v option, do account for
+    all command-line options, and also show how data is aggregated, and
+    if the table content is limited by thresholds, rank selections, etc.
+    
+    An imbalance metric in a line is based on values in main threads
+    across multiple ranks, or on values across all threads, as applicable.
+    
+    An imbalance percent in a line is relative to the maximum value
+    for that line across ranks or threads, as applicable.
+    
+    If the number of Calls for a function is shown as "--", then that
+    function was not traced and the other values in its line summarize
+    the data collected for functions that it calls and that were traced.
+    
+Experiment:  trace
+
+Original path to data file:
+  /pfs/lustrep1/projappl/project_465003392/cimne_femuss-team/Cases/FemussCPU.gid/PFemuss.OMPICRAY+pat+102447-2045707376t/xf-files   (RTS)
+
+Original program:
+  /pfs/lustrep1/projappl/project_465003392/cimne_femuss-team/Prog+Libs/Femuss/Executables/Unix/PFemuss.OMPICRAY
+
+Instrumented with:  pat_build -w -u PFemuss.OMPICRAY
+
+Instrumented program:
+  /pfs/lustrep1/projappl/project_465003392/cimne_femuss-team/Cases/FemussCPU.gid/./PFemuss.OMPICRAY+pat
+
+Program invocation:
+  /pfs/lustrep1/projappl/project_465003392/cimne_femuss-team/Cases/FemussCPU.gid/./PFemuss.OMPICRAY+pat hackatonCase -postprocessfolder post -restartfolder rst
+
+Exit Status:  0 for 1 PE
+
+Memory pagesize:  4 KiB
+
+Memory hugepagesize:  Not Available
+
+Programming environment:  CRAY
+
+Runtime environment variables:
+  CRAYPAT_COMPILER_OPTIONS=1
+  CRAYPAT_LD_LIBRARY_PATH=/opt/cray/pe/perftools/25.03.0/lib64
+  CRAYPAT_OPTS_EXECUTABLE=libexec64/opts
+  CRAYPAT_ROOT=/opt/cray/pe/perftools/25.03.0
+  CRAYPE_VERSION=2.7.34
+  CRAY_BINUTILS_VERSION=/opt/cray/pe/cce/19.0.0
+  CRAY_CC_VERSION=19.0.0
+  CRAY_DSMML_VERSION=0.3.1
+  CRAY_FTN_VERSION=19.0.0
+  CRAY_LIBSCI_VERSION=25.03.0
+  CRAY_MPICH_VERSION=8.1.32
+  CRAY_PERFTOOLS_VERSION=25.03.0
+  EBVERSIONCPECRAY=25.03
+  EBVERSIONLUMIMINTOOLS=26.06
+  LMOD_FAMILY_COMPILER_VERSION=19.0.0
+  LMOD_FAMILY_CPETOOLCHAIN_VERSION=25.03
+  LMOD_FAMILY_CRAYPE_ACCEL_VERSION=false
+  LMOD_FAMILY_CRAYPE_CPU_VERSION=false
+  LMOD_FAMILY_CRAYPE_NETWORK_VERSION=false
+  LMOD_FAMILY_CRAYPE_VERSION=2.7.34
+  LMOD_FAMILY_LIBSCI_VERSION=25.03.0
+  LMOD_FAMILY_LUMI_PARTITION_VERSION=C
+  LMOD_FAMILY_LUMI_SOFTWARESTACK_VERSION=25.03
+  LMOD_FAMILY_MPI_VERSION=8.1.32
+  LMOD_FAMILY_PERFTOOLS_VERSION=false
+  LMOD_FAMILY_PRGENV_VERSION=8.6.0
+  LMOD_VERSION=8.7.55
+  LUMI_LMOD_FAMILY_COMPILER_VERSION=19.0.0
+  LUMI_LMOD_FAMILY_CPETOOLCHAIN_VERSION=25.03
+  LUMI_LMOD_FAMILY_CRAYPE_ACCEL_VERSION=false
+  LUMI_LMOD_FAMILY_CRAYPE_CPU_VERSION=false
+  LUMI_LMOD_FAMILY_CRAYPE_NETWORK_VERSION=false
+  LUMI_LMOD_FAMILY_CRAYPE_VERSION=2.7.34
+  LUMI_LMOD_FAMILY_LIBSCI_VERSION=25.03.0
+  LUMI_LMOD_FAMILY_LUMI_PARTITION_VERSION=C
+  LUMI_LMOD_FAMILY_LUMI_SOFTWARESTACK_VERSION=25.03
+  LUMI_LMOD_FAMILY_MPI_VERSION=8.1.32
+  LUMI_LMOD_FAMILY_PERFTOOLS_VERSION=false
+  LUMI_LMOD_FAMILY_PRGENV_VERSION=8.6.0
+  LUMI_STACK_CPE_VERSION=25.03
+  LUMI_STACK_NAME_VERSION=LUMI/25.03
+  LUMI_STACK_VERSION=25.03
+  MPICH_DIR=/opt/cray/pe/mpich/8.1.32/ofi/crayclang/17.0
+  PAT_RT_PERFCTR_DISABLE_COMPONENTS=nvml,rocm_smi
+  PAT_RT_TRACE_API=1
+  PERFTOOLS_VERSION=25.03.0
+  PMI_CONTROL_PORT=24651
+  PMI_JOBID=22576293
+  PMI_LOCAL_RANK=0
+  PMI_LOCAL_SIZE=1
+  PMI_RANK=0
+  PMI_SHARED_SECRET=18418154929228985451
+  PMI_SIZE=1
+  PMI_UNIVERSE_SIZE=1
+
+Report time environment variables:
+    CRAYPAT_ROOT=/opt/cray/pe/perftools/25.03.0
+
+Number of MPI control variables collected:  51
+
+  (To see the list, specify: -s mpi_cvar=show)
+
+Report command line options:  -T -o trace_profiling_CG_CPU
+
+Operating system:
+  Linux 6.4.0-150600.23.73_15.0.14-cray_shasta_c #1 SMP Tue Oct 21 11:16:37 PM EEST 2025 (89d3c98)
+
+Estimated minimum instrumentation overhead per call of a traced function,
+  which was subtracted from the data shown in this report
+  (for raw data, use the option:  -s overhead=include):
+    Time  0.047  microsecs
+
+Number of traced functions that were called:  8
+
+  (To see the list, specify:  -s traced_functions=show)
+
